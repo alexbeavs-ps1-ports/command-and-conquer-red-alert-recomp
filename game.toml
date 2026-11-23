@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Command & Conquer - Red Alert"
+id = "SLUS-00431"
+players = 1
+exe = "disc/SLUS_004.31"
+disc = "disc/Command & Conquer - Red Alert (USA) (Disc 1) (Allies).cue"
+discs = ["disc/Command & Conquer - Red Alert (USA) (Disc 1) (Allies).cue"]
+disc_serials = ["SLUS-00431"]
+load_address = "0x80010000"
+entry_pc = "0x801562E4"
+text_size = "0x001AC000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Command & Conquer - Red Alert (USA) (Disc 1) (Allies).bin"
+cue_name = "Command & Conquer - Red Alert (USA) (Disc 1) (Allies).cue"
+boot_exe = "SLUS_004.31"
+known_sizes = [735569184]
+known_md5 = [
+  "95e42f19cb451bd63c4c9c490917a750",
+]
+known_sha1 = [
+  "add8810f6d040483505f8fa2ae3a72071d4f0e71",
+]
+known_crc32 = [
+  "5d9bd1b5",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH1001.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Command & Conquer - Red Alert Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "a4a35bab17f7866947bc986f94fa467ce3b432bb59414c4e95a5ce8f408bcb62"

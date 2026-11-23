@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "command-and-conquer-red-alert-psx",
+  "name": "Command & Conquer - Red Alert",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "command-and-conquer-red-alert-recomp",
+  "rom_identity": {
+    "crc32": [
+      "5d9bd1b5"
+    ],
+    "md5": [
+      "95e42f19cb451bd63c4c9c490917a750"
+    ],
+    "sha1": [
+      "add8810f6d040483505f8fa2ae3a72071d4f0e71"
+    ],
+    "disc_serials": [
+      "SLUS-00431"
+    ],
+    "sizes": [
+      735569184
+    ],
+    "filenames": [
+      "Command & Conquer - Red Alert (USA) (Disc 1) (Allies).cue",
+      "Command & Conquer - Red Alert (USA) (Disc 1) (Allies).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "a4a35bab17f7866947bc986f94fa467ce3b432bb59414c4e95a5ce8f408bcb62"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/command-and-conquer-red-alert-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "command-and-conquer-red-alert-*-windows-x64.zip",
+      "linux-x64": "command-and-conquer-red-alert-*-linux-x64.zip",
+      "macos-arm64": "command-and-conquer-red-alert-*-macos-arm64.zip",
+      "macos-x64": "command-and-conquer-red-alert-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "command_and_conquer_red_alert.exe",
+    "linux": "command_and_conquer_red_alert",
+    "macos": "command_and_conquer_red_alert"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/command-and-conquer-red-alert-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

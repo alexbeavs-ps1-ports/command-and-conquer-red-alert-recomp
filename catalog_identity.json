@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "Command & Conquer - Red Alert",
+    "id": "SLUS-00431",
+    "boot_exe": "SLUS_004.31"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "USA",
+    "players": 1
+  },
+  "rom_identity": {
+    "cue_name": "Command & Conquer - Red Alert (USA) (Disc 1) (Allies).cue",
+    "bin_name": "Command & Conquer - Red Alert (USA) (Disc 1) (Allies).bin",
+    "track_counts": [
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 735569184,
+      "md5": "95e42f19cb451bd63c4c9c490917a750",
+      "sha1": "add8810f6d040483505f8fa2ae3a72071d4f0e71",
+      "crc32": "5d9bd1b5"
+    },
+    "disc_fp": "a4a35bab17f7866947bc986f94fa467ce3b432bb59414c4e95a5ce8f408bcb62"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x801562E4",
+    "text_size": "0x001AC000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 1190,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}
